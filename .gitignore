@@ -1,0 +1,77 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+.keys/
+*.pem
+*.key
+*_rsa
+*_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# Datasets & large / generated artifacts
+data/
+**/data/
+outs/
+**/runs/
+**/artifacts/
+**/models/
+**/figures/
+*.csv
+*.json
+*.zip
+*.h5
+*.hdf5
+*.keras
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.mat
+*.parquet
+*.feather
+*.arrow
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+*.ipynb
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+__MACOSX/
+
+# Nested WiPT-ML venv / local IDE junk (leave WiPT-ML code alone otherwise)
+codes/WiPT-ML/venv/
+codes/WiPT-ML/.idea/
+codes/WiPT-ML/
